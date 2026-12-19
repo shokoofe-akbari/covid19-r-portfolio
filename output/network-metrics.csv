@@ -1,0 +1,6 @@
+"node","in_degree","out_degree","betweenness","hub_score","authority_score","community"
+"Demo A",1,2,6,1,0,1
+"Demo B",1,1,0,0.618033988749895,0.618033988749895,1
+"Demo C",2,1,6,3.26286360315105e-16,1,1
+"Demo D",1,1,6,3.26286360315105e-16,0,1
+"Demo E",1,1,6,2.61029088252084e-16,0,1
